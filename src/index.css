@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body,
+#root {
+  background-color: rgb(252, 255, 254);
+  color: rgb(28, 24, 22);
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  min-height: 100dvh;
+}
+
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Playfair Display', Georgia, serif;
+    letter-spacing: -0.01em;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold tracking-wide transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-marius-red/40;
+  }
+  .btn-primary {
+    @apply btn bg-marius-red text-marius-white shadow-glow hover:bg-marius-red-deep hover:-translate-y-0.5;
+  }
+  .btn-secondary {
+    @apply btn border border-marius-red text-marius-red bg-marius-white hover:bg-marius-red hover:text-marius-white;
+  }
+  .btn-ghost {
+    @apply btn text-marius-charcoal hover:bg-marius-cream;
+  }
+  .btn-whatsapp {
+    @apply btn bg-[#25D366] text-white shadow-soft hover:bg-[#1ea855];
+  }
+  .btn-call {
+    @apply btn bg-marius-charcoal text-marius-white hover:bg-black;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wider;
+  }
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+  .section {
+    @apply py-16 sm:py-20 lg:py-24;
+  }
+  .eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full border border-marius-red/20 bg-marius-red/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-marius-red;
+  }
+  .card {
+    @apply rounded-2xl border border-marius-cream-warm bg-marius-white shadow-soft;
+  }
+  .input {
+    @apply w-full rounded-xl border border-marius-gray-soft/60 bg-marius-white px-4 py-3 text-sm text-marius-charcoal placeholder:text-marius-gray focus:border-marius-red focus:outline-none focus:ring-2 focus:ring-marius-red/20;
+  }
+  .label {
+    @apply mb-1.5 block text-xs font-semibold uppercase tracking-wider text-marius-gray;
+  }
+}
+
+.gradient-food {
+  background:
+    radial-gradient(120% 80% at 0% 0%, rgba(252, 255, 254, 0.25), transparent 60%),
+    radial-gradient(120% 80% at 100% 100%, rgba(196, 154, 88, 0.35), transparent 60%),
+    linear-gradient(135deg, rgb(140, 22, 18) 0%, rgb(170, 40, 34) 45%, rgb(244, 232, 213) 100%);
+}
+
+.gradient-rooftop {
+  background:
+    radial-gradient(80% 50% at 50% 0%, rgba(252, 255, 254, 0.25), transparent 60%),
+    linear-gradient(180deg, rgb(140, 22, 18) 0%, rgb(110, 16, 14) 60%, rgb(28, 24, 22) 100%);
+}
+
+.gradient-cream {
+  background: linear-gradient(180deg, rgb(252, 255, 254) 0%, rgb(248, 241, 230) 100%);
+}
+
+.dotted-grid {
+  background-image: radial-gradient(rgba(140, 22, 18, 0.12) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: rgba(140, 22, 18, 0.3);
+  border-radius: 9999px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
